@@ -1,0 +1,1 @@
+Ten minutes after my new CDN caching rule cut load times by 90%, 40,000 customers hit refresh and landed inside our CEO's bank account.
